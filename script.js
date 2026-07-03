@@ -166,14 +166,31 @@ const RECURSOS = {
     problemaFamiliar:     { imgSrc: 'img/infografia-11.jpeg', title: 'Problemas familiares', desc: 'Entenderlos es el primer paso para construir relaciones más sanas.' },
   },
   guias: {
-    violenciaPsico:    { imgSrc: 'img/guia1.jpeg', title: 'Violencia Psicológica', desc: 'Técnica para identificar el desequilibrio y tomar acciones para recuperar tu bienestar.' },
-    sexualidadSalud:   { imgSrc: 'img/guia2.jpeg', title: 'Sexualidad y salud sexual', desc: 'Herramientas para comprender y cuidar tu salud sexual.' },
-    adicciones:        { imgSrc: 'img/guia3.jpeg', title: 'Adicciones', desc: 'Técnicas para identificar desencadenantes y recuperar tu libertad.' },
-    problemaSueño:     { imgSrc: 'img/guia4.jpeg', title: 'Bitácora del descanso y sueño reparador', desc: 'Registra patrones de sueño e identifica desencadenantes para mejorar tu descanso.' },
-    ira:               { imgSrc: 'img/guia5.jpeg', title: 'Bitácora del volcán emocional', desc: 'Registra e identifica la ira antes de que estalle. Desarrolla estrategias de calma.' },
-    autolesiones:      { imgSrc: 'img/guia6.jpeg', title: 'Autolesiones y búsqueda de ayuda', desc: 'Crea un plan de seguridad y fortalece tu red de apoyo.' },
-    ansiedadSocial:    { imgSrc: 'img/guia7.jpeg', title: 'Ansiedad social: exposición gradual', desc: 'Enfrenta miedos sociales de manera progresiva, paso a paso.' },
-    proyectoVida:      { imgSrc: 'img/guia8.jpeg', title: 'Proyecto de vida y toma de decisiones', desc: 'Alinea tus valores, identifica tus metas y toma decisiones conscientes.' },
+    adherencia:           { imgSrc: 'img/guia1.jpeg', title: 'Adherencia Terapéutica', desc: 'Herramienta: Checklist "¿Estoy cuidando mi proceso terapéutico?"' },
+    ansiedad:             { imgSrc: 'img/guia2.jpeg', title: 'Ansiedad', desc: 'Herramienta: Semáforo de la Ansiedad' },
+    ataquesPanico:        { imgSrc: 'img/guia3.jpeg', title: 'Ataques de pánico', desc: 'Herramienta: Reconociendo mis señales de alarma' },
+    estres:               { imgSrc: 'img/guia4.jpeg', title: 'Estrés', desc: 'Herramienta: Mi termómetro del estrés' },
+    depresion:            { imgSrc: 'img/guia5.jpeg', title: 'Depresión', desc: 'Herramienta: Activación conductual - Pequeños pasos, grandes cambios' },
+    duelo:                { imgSrc: 'img/guia6.jpeg', title: 'Duelo', desc: 'Herramienta: Acompañando mi proceso de pérdida' },
+    bajaAutoestima:       { imgSrc: 'img/guia7.jpeg', title: 'Baja autoestima', desc: 'Herramienta: Mi espejo de fortalezas' },
+    regulacionEmocional:  { imgSrc: 'img/guia8.jpeg', title: 'Regulación emocional', desc: 'Herramienta: Mi semáforo emocional' },
+    problemasPareja:      { imgSrc: 'img/guia9.jpeg', title: 'Problemas de pareja', desc: 'Herramienta: Puerta de comunicación' },
+    dependenciaEmocional: { imgSrc: 'img/guia10.jpeg', title: 'Dependencia emocional', desc: 'Herramienta: Mi brújula interior' },
+    problemasFamiliares:  { imgSrc: 'img/guia11.jpeg', title: 'Problemas familiares', desc: 'Herramienta: Árbol de la comprensión familiar' },
+    violenciaPsico:       { imgSrc: 'img/guia12.jpeg', title: 'Violencia Psicológica', desc: 'Herramienta: Balanza psicológica' },
+    sexualidadSalud:      { imgSrc: 'img/guia13.jpeg', title: 'Sexualidad y salud sexual', desc: 'Herramienta: Mi guía de autoconocimiento sexual' },
+    tdah:                 { imgSrc: 'img/guia14.jpeg', title: 'TDAH', desc: 'Herramienta: Caja de estrategias para la atención y el enfoque' },
+    tea:                  { imgSrc: 'img/guia15.jpeg', title: 'Trastorno del espectro autista (TEA)', desc: 'Herramienta: Mi mapa de apoyo y comprensión' },
+    tca:                  { imgSrc: 'img/guia16.jpeg', title: 'Trastornos de la conducta alimentaria (TCA)', desc: 'Herramienta: Mi relación saludable con la alimentación' },
+    adicciones:           { imgSrc: 'img/guia17.jpeg', title: 'Adicciones', desc: 'Herramienta: Adicto' },
+    habilidadesSociales:  { imgSrc: 'img/guia18.jpeg', title: 'Habilidades sociales', desc: 'Herramienta: Mi caja de conversaciones' },
+    bullying:             { imgSrc: 'img/guia19.jpeg', title: 'Acoso escolar y bullying', desc: 'Herramienta: Mi escudo de protección' },
+    burnout:              { imgSrc: 'img/guia20.jpeg', title: 'Burnout académico o laboral', desc: 'Herramienta: Balanza energía - desgaste' },
+    problemaSueno:        { imgSrc: 'img/guia21.jpeg', title: 'Bitácora del descanso y sueño reparador', desc: 'Técnica para registrar patrones de sueño y vigilia, y hábitos diarios, para identificar desencadenantes de problemas de sueño y mejorar tu descanso.' },
+    ira:                  { imgSrc: 'img/guia22.jpeg', title: 'Bitácora del volcán emocional (Manejo de la ira)', desc: 'Herramienta: Bitácora semanal del sueño' },
+    autolesiones:         { imgSrc: 'img/guia23.jpeg', title: 'Autolesiones y búsqueda de ayuda (Red de seguridad)', desc: 'Herramienta: El volcán emocional' },
+    ansiedadSocial:       { imgSrc: 'img/guia24.jpeg', title: 'Ansiedad social (Escalera de exposición gradual)', desc: 'Herramienta: Escalera de exposición gradual' },
+    proyectoVida:         { imgSrc: 'img/guia25.jpeg', title: 'Proyecto de vida y toma de decisiones', desc: 'Herramienta: Brújula del futuro' }
   }
 };
 
@@ -442,11 +459,16 @@ function getRecommendations(respuestas) {
 
 function obtenerNombreArea(valor) {
   const nombres = {
-    adherencia: "Adherencia terapéutica", ansiedad: "Ansiedad", ataquePanico: "Ataques de pánico",
-    estres: "Manejo del Estrés", depresion: "Depresión", duelo: "Proceso de Duelo",
-    bajaAutoestima: "Autoestima", regulacionEmocional: "Regulación emocional", tdah: "Neurodivergencia",
-    burnout: "Burnout", problemaSueño: "Higiene del Sueño"
-    // Agrega aquí las demás si quieres que el texto de la especialidad del psicólogo sea exacto
+    adherencia: 'Adherencia terapéutica', ansiedad: 'Ansiedad', ataquePanico: 'Ataques de pánico',
+    estres: 'Estrés', depresion: 'Depresión', duelo: 'Duelo', bajaAutoestima: 'Baja autoestima',
+    regulacionEmocional: 'Regulación emocional', problemaPareja: 'Problemas de pareja',
+    dependenciaEmocional: 'Dependencia emocional', problemaFamiliar: 'Problemas familiares',
+    violenciaPsico: 'Violencia psicológica', sexualidadSalud: 'Sexualidad y salud sexual',
+    tdah: 'TDAH', tea: 'TEA', tca: 'Trastornos de la conducta alimentaria',
+    adicciones: 'Adicciones', habilidadSociales: 'Habilidades sociales',
+    bullying: 'Acoso escolar y bullying', burnout: 'Burnout', problemaSueño: 'Problemas de sueño',
+    ira: 'Manejo de la ira', autolesiones: 'Autolesiones', ansiedadSocial: 'Ansiedad social',
+    proyectoVida: 'Proyecto de vida',
   };
   return nombres[valor] || "Salud Mental";
 }
